@@ -85,3 +85,21 @@ CACHE_AUTH
 CACHE_PORT
 
 ## Configure frontend
+
+Now you need to configure the frontend to connect to your server, in order to do that you have two ways, the first and easier is when you enter to the panel click in this icon left bottom:
+
+![configuration icon](https://i.imgur.com/1bGFdv5.png)
+
+Then put the link of the user-service for example: http://your-server-ip:3000.
+
+This have the problem that you will need to configure this in all of your devices when you enter on the panel.
+
+If you want to persist this configuration and don't need put all the times on that button, you need to change the project file rustmon/src/environments/environment.prod.ts and change this line by your url:
+
+`uDataApi: 'https://rustmon.tercerpiso.net',`
+
+like this:
+
+`uDataApi: 'http://your-server-ip:3000',`
+
+And build the frontend project and run again.
