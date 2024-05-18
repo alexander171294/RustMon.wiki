@@ -51,4 +51,37 @@ To install dependencies and:
 
 Now you have the html files to upload by FTP on /rustmon/dist/rustmon folder.
 
-##
+# The utilities
+
+If you access to rustmon previously hosted, you will notice that some features doesn't work, is because this project need an utility server, this only works on a VPS/Dedicated or any server that you can run commands on a terminal.
+
+## Docker
+
+Go to your server terminal and run this commands:
+
+`docker run --name rustmonRedis -p 6379:6379 -d redis redis-server --requirepass 38674516`
+
+changing 38674516 with a random password and then:
+
+`docker run -p 3000:3000 -e STEAM_API="YOUR-STEAM-API-KEY" -e CACHE_HOST="YOUR-SERVER-HOST" -e CACHE_AUTH="38674516" -e CACHE_PORT="6379" -itd alexander171294/rustmon-service:latest`
+
+This will run the service over 3000 port, and you can access using your-server-ip:3000
+
+## Building
+
+If you have nodejs and don't want to use docker for any reason, you need to run an instance of redis, and then build the project in that folder with this commands:
+
+`npm i`
+
+`npm run build`
+
+`npm run start:prod`
+
+setting the environments:
+
+STEAM_API
+CACHE_HOST
+CACHE_AUTH
+CACHE_PORT
+
+## Configure frontend
