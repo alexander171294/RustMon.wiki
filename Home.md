@@ -1,8 +1,6 @@
 Welcome to the RustMon wiki!
 
-# Instructions
-
-## Introduction
+# Instruction
 
 Exists two ways to run this project, building the HTML & JS, or Building with docker, the first version you can host the files in a standard web hosting like hostgator, or something like that.
 
