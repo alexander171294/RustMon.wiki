@@ -55,6 +55,8 @@ Now you have the html files to upload by FTP on /rustmon/dist/rustmon folder.
 
 If you access to rustmon previously hosted, you will notice that some features doesn't work, is because this project need an utility server, this only works on a VPS/Dedicated or any server that you can run commands on a terminal.
 
+See your Steam Api Key documentation: [https://steamcommunity.com/dev/apikey](HERE)
+
 ## Docker
 
 Go to your server terminal and run this commands:
